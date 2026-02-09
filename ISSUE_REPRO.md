@@ -9,13 +9,13 @@
 ## Current behavior
 
 1. Run `pnpm dev` with WebStorm debugger attached
-2. Vite reports ready, but all HTTP requests return **503 "Node env runner worker is unavailable"**
+2. Console reports ready, but all HTTP requests return **503 "Node env runner worker is unavailable"**
 4. No errors, no crashes in the console but the web app does not load properly
 
 ## Expected behavior
 
-http://localhost:3000 to return a code 200 with website loaded
-Using vscode to attach a debugger works as expected
+http://localhost:3000 to return code 200 with website loaded
+Using vscode to attach a debugger to `pnpm dev` works as expected
 
 ## Reproduction
 
